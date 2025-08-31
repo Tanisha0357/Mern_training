@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let i = Number(prompt("Enter Your  age..."));
+        if(i<18 && i>=0){
+           alert("Sorry but you cant drive....");
+        } 
+        if(i<0){
+            console.error("Sorry this is not a valid age...");
+        }
+        let c = confirm("DO you want to see prompt again.....");
+        while(c){
+            let i = Number(prompt("Enter Your  age..."));
+            if(i<18 && i>=0){
+           alert("Sorry but you cant drive....");
+           
+        }
+        if(i<0){
+            console.error("Sorry this is not a valid age...");
+        }
+         c = confirm("DO you want to see prompt again....."); 
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 160" role="img" aria-labelledby="title desc">
+  <title id="title">The Everyday Craft — Bulb Mark Logo</title>
+  <desc id="desc">Wordmark with a minimal idea bulb symbol</desc>
+  <style>
+    .brand { font: 800 64px/1.1 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Helvetica, Arial, "Noto Sans"; letter-spacing:-0.4px; }
+    .tag   { font: 500 22px/1.2 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Helvetica, Arial, "Noto Sans"; opacity:.7; }
+  </style>
+  <!-- bulb icon -->
+  <g transform="translate(0,10)" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round">
+    <path d="M70 30a50 50 0 0 1 50 50c0 18-8 28-20 40-8 8-14 17-16 30H56c-2-13-8-22-16-30-12-12-20-22-20-40a50 50 0 0 1 50-50z"/>
+    <path d="M52 150h36M48 132h44"/>
+    <path d="M70 8v14M30 20l10 10M110 20l-10 10M16 58h14M130 58h-14"/>
+  </g>
+  <!-- text -->
+  <g transform="translate(160,0)" fill="currentColor">
+    <text class="brand" x="0" y="78">The Everyday Craft</text>
+    <text class="tag"   x="2" y="115">smart tips • honest stories • better living</text>
+  </g>
+</svg>
